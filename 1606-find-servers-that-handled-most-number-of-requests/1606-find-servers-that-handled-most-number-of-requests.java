@@ -1,28 +1,24 @@
 class Solution {
+    record Job(int at, int server) {}  // at: the time its server frees up
+
     public List<Integer> busiestServers(int k, int[] arrival, int[] load) {
-        TreeSet<Integer> free = new TreeSet<>();
-        for (int i = 0; i < k; i++) free.add(i);
-        PriorityQueue<long[]> busy = new PriorityQueue<>((a, b) -> Long.compare(a[0], b[0]));
-        int[] cnt = new int[k];
-        int n = arrival.length;
-        for (int i = 0; i < n; i++) {
-            long t = arrival[i];
-            while (!busy.isEmpty() && busy.peek()[0] <= t) {
-                free.add((int) busy.poll()[1]);
+        PriorityQueue<Integer> free = new PriorityQueue<>();  // each free server, keyed by its next turn
+        for (int x = 0; x < k; x++) free.add(x);  // at request 0, server x's next turn is x
+        PriorityQueue<Job> busy = new PriorityQueue<>(Comparator.comparingInt(Job::at));
+
+        int[] handled = new int[k];
+        for (int i = 0; i < arrival.length; i++) {
+            while (!busy.isEmpty() && busy.peek().at() <= arrival[i]) {  // done by the arrival
+                int x = busy.poll().server();
+                free.add(i + Math.floorMod(x - i, k));  // its first turn from i on
             }
-            if (free.isEmpty()) continue;
-            int pref = i % k;
-            Integer s = free.ceiling(pref);
-            if (s == null) s = free.first();
-            free.remove(s);
-            cnt[s]++;
-            busy.offer(new long[]{t + load[i], s});
+            if (free.isEmpty()) continue;  // none free: the request is dropped
+            int x = free.poll() % k;
+            busy.add(new Job(arrival[i] + load[i], x));
+            handled[x]++;
         }
-        int mx = 0;
-        for (int c : cnt) mx = Math.max(mx, c);
-        List<Integer> ans = new ArrayList<>();
-        for (int i = 0; i < k; i++)
-            if (cnt[i] == mx) ans.add(i);
-        return ans;
+
+        int most = Arrays.stream(handled).max().getAsInt();
+        return IntStream.range(0, k).filter(x -> handled[x] == most).boxed().toList();
     }
 }
