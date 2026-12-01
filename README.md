@@ -183,6 +183,7 @@ If you find this repository helpful, consider giving it a ⭐ — it motivates m
 | [0004-median-of-two-sorted-arrays](https://github.com/pratikadamas/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/pratikadamas/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0633-sum-of-square-numbers](https://github.com/pratikadamas/Leetcode/tree/master/0633-sum-of-square-numbers) |
+| [1201-ugly-number-iii](https://github.com/pratikadamas/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/pratikadamas/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pratikadamas/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/pratikadamas/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -331,6 +332,7 @@ If you find this repository helpful, consider giving it a ⭐ — it motivates m
 | [0877-stone-game](https://github.com/pratikadamas/Leetcode/tree/master/0877-stone-game) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/pratikadamas/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1140-stone-game-ii](https://github.com/pratikadamas/Leetcode/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/pratikadamas/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1323-maximum-69-number](https://github.com/pratikadamas/Leetcode/tree/master/1323-maximum-69-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/pratikadamas/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/pratikadamas/Leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -602,6 +604,7 @@ If you find this repository helpful, consider giving it a ⭐ — it motivates m
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/pratikadamas/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/pratikadamas/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/pratikadamas/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/pratikadamas/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
@@ -625,6 +628,7 @@ If you find this repository helpful, consider giving it a ⭐ — it motivates m
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/pratikadamas/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/pratikadamas/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/pratikadamas/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/pratikadamas/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
@@ -787,4 +791,20 @@ If you find this repository helpful, consider giving it a ⭐ — it motivates m
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/pratikadamas/Leetcode/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/pratikadamas/Leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/pratikadamas/Leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/pratikadamas/Leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/pratikadamas/Leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
