@@ -171,6 +171,7 @@ If you find this repository helpful, consider giving it a ⭐ — it motivates m
 | [3718-smallest-missing-multiple-of-k](https://github.com/pratikadamas/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/pratikadamas/Leetcode/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/pratikadamas/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/pratikadamas/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/pratikadamas/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/pratikadamas/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/pratikadamas/Leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -328,6 +329,7 @@ If you find this repository helpful, consider giving it a ⭐ — it motivates m
 | [3718-smallest-missing-multiple-of-k](https://github.com/pratikadamas/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/pratikadamas/Leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/pratikadamas/Leetcode/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/pratikadamas/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/pratikadamas/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Math
 |  |
@@ -491,6 +493,7 @@ If you find this repository helpful, consider giving it a ⭐ — it motivates m
 | [3536-maximum-product-of-two-digits](https://github.com/pratikadamas/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pratikadamas/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/pratikadamas/Leetcode/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/pratikadamas/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/pratikadamas/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/pratikadamas/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/pratikadamas/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -657,6 +660,7 @@ If you find this repository helpful, consider giving it a ⭐ — it motivates m
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/pratikadamas/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/pratikadamas/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pratikadamas/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/pratikadamas/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/pratikadamas/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Combinatorics
 |  |
