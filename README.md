@@ -188,6 +188,7 @@ If you find this repository helpful, consider giving it a ⭐ — it motivates m
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/pratikadamas/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0278-first-bad-version](https://github.com/pratikadamas/Leetcode/tree/master/0278-first-bad-version) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/pratikadamas/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0633-sum-of-square-numbers](https://github.com/pratikadamas/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [1201-ugly-number-iii](https://github.com/pratikadamas/Leetcode/tree/master/1201-ugly-number-iii) |
@@ -858,4 +859,8 @@ If you find this repository helpful, consider giving it a ⭐ — it motivates m
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/pratikadamas/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/pratikadamas/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
